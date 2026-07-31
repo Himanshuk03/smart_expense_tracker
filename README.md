@@ -116,4 +116,3 @@ http://localhost:3000/expenses/search?keyword=Grocery
 
 - No database is used.
 - Data is stored in a local JSON file.
-- This project is simple and beginner-friendly, so it is easy to understand and learn from.
