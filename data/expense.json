@@ -1,0 +1,29 @@
+[
+    {
+        "id": "a2d26646-25fe-4cb2-bff5-42a06aa8d1a9",
+        "name": "Mango",
+        "quantity": 1,
+        "measure": "Kg",
+        "amount": 180,
+        "category": "Food Item",
+        "date": "2026-07-31"
+    },
+    {
+        "id": "681a546e-ed75-4f49-aa38-4ca78525df7e",
+        "name": "Maaltaa",
+        "quantity": 3,
+        "measure": "Kg",
+        "amount": 253.8,
+        "category": "Food Item",
+        "date": "2026-07-31"
+    },
+    {
+        "id": "c734330c-fd87-41e5-b542-de51f663b08d",
+        "name": "Pen",
+        "quantity": 5,
+        "measure": "quantity",
+        "amount": 150,
+        "category": "General Item",
+        "date": "2026-07-31"
+    }
+]
